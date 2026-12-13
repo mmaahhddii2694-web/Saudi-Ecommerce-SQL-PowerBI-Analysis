@@ -71,7 +71,7 @@ The data itself is not included in this repository.
 ## 📂 Project Files
 
 * [`ecommerce_analysis.sql`](ecommerce_analysis.sql): 16 PostgreSQL queries with bilingual (Arabic/English) documentation and results, including data cleaning (`raw_signups`), CTEs and window functions.
-* [`presentation.pptx`](presentation.pptx): bilingual presentation of the findings, with the SQL queries and their results in an appendix.
+* [`presentation.pdf`](presentation.pdf) — Executive presentation deck summarizing findings, dashboard visuals, and recommendations.
 
 ---
 
