@@ -70,9 +70,16 @@ The data itself is not included in this repository.
 
 ## 📂 Project Files
 
-* * [`ecommerce_analysis.sql`](ecommerce_analysis.sql): 16 PostgreSQL queries with bilingual (Arabic/English) documentation and results, including data cleaning (`raw_signups`), CTEs and window functions.
+* [`ecommerce_analysis.sql`](ecommerce_analysis.sql): 16 PostgreSQL queries with bilingual (Arabic/English) documentation and results, including data cleaning (`raw_signups`), CTEs and window functions.
 * [`presentation.pptx`](presentation.pptx): bilingual presentation of the findings, with the SQL queries and their results in an appendix.
 
 ---
+
+---
+
+## 📬 Contact
+
+* **LinkedIn:** https://www.linkedin.com/in/mahdi-alhajji-7560b1371?utm_source=share_via&utm_content=profile&utm_medium=member_ios
+* **Email:** mahdi.2694@hotmail.com
 
 **Prepared by:** Mahdi Alhajji
